@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inclinometer CSV Plotter — Free Borehole Displacement Comparison Tool</title>
+    <meta name="description" content="Free browser-based geotechnical tool to compare two borehole inclinometer CSV surveys by depth, flag missing or duplicate readings with zero interpolation, and export PNG plots and CSV results.">
+    <link rel="canonical" href="https://soilcreate.com/tools/inclinometer-csv-plotter/">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2320333d'/%3E%3Cline x1='16' y1='5' x2='16' y2='27' stroke='%2382959e' stroke-width='1.5' stroke-dasharray='2 2'/%3E%3Cpolyline points='24,6 22,12 19,18 16,26' fill='none' stroke='%23d96b3a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='24' cy='6' r='2.2' fill='%23d96b3a'/%3E%3Ccircle cx='16' cy='26' r='2.2' fill='%23ffffff'/%3E%3C/svg%3E">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://soilcreate.com/tools/inclinometer-csv-plotter/">
+    <meta property="og:site_name" content="SoilCreate">
+    <meta property="og:title" content="Inclinometer CSV Plotter — Borehole Displacement Comparison Tool">
+    <meta property="og:description" content="Compare baseline and current borehole inclinometer surveys in your browser. Supports m/ft, mm/in, comma decimals, data quality checks, and PNG/CSV export. Files stay 100% local.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Inclinometer CSV Plotter — Borehole Displacement Comparison Tool">
+    <meta name="twitter:description" content="Free client-side geotechnical utility to plot Axis A/B inclinometer displacement vs. depth, flag missing/duplicate readings, and export PNG/CSV.">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Inclinometer CSV Plotter",
+        "url": "https://soilcreate.com/tools/inclinometer-csv-plotter/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (Web Browser)",
+        "isAccessibleForFree": true,
+        "description": "Browser-based geotechnical engineering tool to compare baseline and current borehole inclinometer CSV surveys by depth, check missing or duplicate readings without interpolation, and export PNG profiles and CSV comparison tables.",
+        "featureList": [
+          "100% local browser execution (no server upload)",
+          "Side-by-side Axis A and Axis B displacement vs. depth profiles",
+          "Automatic unit conversion (metres/feet, millimetres/inches)",
+          "Period and comma decimal separator support",
+          "Missing, invalid, duplicate, and unmatched depth data checks",
+          "PNG chart export and comparison/audit CSV downloads"
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "SoilCreate",
+          "url": "https://soilcreate.com/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
